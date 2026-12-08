@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:04:06+05:30",
+ "updated": "2026-12-08T12:44:07+05:30",
  "events": [
   {
    "id": "galle-rfsl",
@@ -407,19 +407,6 @@
    "time": "Reporting 5:00 AM; start time TBA"
   },
   {
-   "id": "rfh-1000-dreams",
-   "name": "Run for Hope – 1000 Dreams",
-   "type": "fun",
-   "start": "2026-12-19",
-   "city": "Colombo",
-   "dist": "See event page",
-   "org": "Voice Foundation (vforv)",
-   "about": "Year-end Colombo edition of the Run for Hope charity series.",
-   "url": "https://vforv.org/event-registration/?event=RFH-2026-CD",
-   "src": "vforv.org",
-   "time": "6:30 AM"
-  },
-  {
    "id": "paws-tails",
    "name": "Paws & Tails – Run for Animal Welfare",
    "type": "fun",
@@ -493,6 +480,19 @@
    "about": "Listed on SingleTree Events. Added automatically; check the event page for distances, start time and registration.",
    "url": "https://singletreeevents.com/event/i-love-kandy-run-2027/",
    "src": "SingleTree Events"
+  },
+  {
+   "id": "run-for-hope-fitfest",
+   "name": "Run for Hope - Fitfest",
+   "type": "fun",
+   "start": "2027-01-30",
+   "city": "One Galle Face Mall",
+   "dist": "See event page",
+   "org": "Listed by Colombo Night Run",
+   "about": "Listed on Colombo Night Run. Added automatically; check the event page for distances, start time and registration.",
+   "url": "https://hub.vforv.org/e/events/rfh-27-n-c",
+   "src": "Colombo Night Run",
+   "time": "7:30 AM"
   },
   {
    "id": "weligama-surf-run-2027",
@@ -584,17 +584,17 @@
    "src": "SingleTree Events"
   },
   {
-   "id": "run-for-hope-fitfest",
-   "name": "Run for Hope - Fitfest",
+   "id": "rfh-1000-dreams",
+   "name": "Run for Hope – 1000 Dreams",
    "type": "fun",
    "start": "2027-03-29",
-   "city": "One Galle Face Mall",
+   "city": "Colombo",
    "dist": "See event page",
-   "org": "Listed by Colombo Night Run",
-   "about": "Listed on Colombo Night Run. Added automatically; check the event page for distances, start time and registration.",
-   "url": "https://hub.vforv.org/e/events/rfh-27-n-c",
-   "src": "Colombo Night Run",
-   "time": "7:30 AM"
+   "org": "Voice Foundation (vforv)",
+   "about": "Year-end Colombo edition of the Run for Hope charity series.",
+   "url": "https://vforv.org/event-registration/?event=RFH-2026-CD",
+   "src": "vforv.org",
+   "time": "6:30 AM"
   },
   {
    "id": "colombo-second-edition-run-for-sri-lanka-5th-event-of-2027",
