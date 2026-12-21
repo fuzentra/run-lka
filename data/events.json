@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:29:39+05:30",
+ "updated": "2026-12-21T05:54:35+05:30",
  "events": [
   {
    "id": "galle-rfsl",
@@ -483,6 +483,21 @@
    "src": "SingleTree Events"
   },
   {
+   "id": "colombo-night-run-2027",
+   "name": "Colombo Night Run 2027",
+   "type": "road",
+   "start": "2027-01-17",
+   "city": "Colombo (venue to be announced)",
+   "time": "Evening (start time to be announced)",
+   "dist": "10K · 5K · 2K",
+   "org": "SingleTree Events",
+   "about": "A night-time running festival through Colombo, billed as the first of its kind in Sri Lanka. Run 2K, 5K or 10K, followed by after-run celebrations through the night. Every finisher gets a T-shirt and an exclusive finisher's medal, and prizes go to 40 winners, men and women, in each category. Organised by SingleTree Events; not the same as the free weekly Colombo Night Run community group.",
+   "url": "https://singletreeevents.com/",
+   "src": "SingleTree Events (Facebook)",
+   "reg": "Opening soon",
+   "end": "2027-03-14"
+  },
+  {
    "id": "i-love-kandy-run-2027",
    "name": "I LOVE KANDY RUN 2027",
    "type": "fun",
@@ -504,6 +519,18 @@
    "org": "Listed by Colombo Night Run",
    "about": "Listed on Colombo Night Run. Added automatically; check the event page for distances, start time and registration.",
    "url": "https://stride-for-goals-2027.vercel.app/",
+   "src": "Colombo Night Run"
+  },
+  {
+   "id": "miles-for-the-wild",
+   "name": "Miles for the Wild",
+   "type": "fun",
+   "start": "2027-01-23",
+   "city": "Royal College",
+   "dist": "See event page",
+   "org": "Listed by Colombo Night Run",
+   "about": "Listed on Colombo Night Run. Added automatically; check the event page for distances, start time and registration.",
+   "url": "https://milesforthewild.gpass.lk/",
    "src": "Colombo Night Run"
   },
   {
@@ -544,6 +571,18 @@
    "src": "SingleTree Events (Facebook poster)"
   },
   {
+   "id": "run-for-their-lives-rftl-13th-edition",
+   "name": "Run for their Lives (RFTL) - 13th Edition",
+   "type": "fun",
+   "start": "2027-02-07",
+   "city": "Race Course Colombo",
+   "dist": "See event page",
+   "org": "Listed by Colombo Night Run",
+   "about": "Listed on Colombo Night Run. Added automatically; check the event page for distances, start time and registration.",
+   "url": "https://rftl.lk/",
+   "src": "Colombo Night Run"
+  },
+  {
    "id": "ella-first-edition",
    "name": "Ella Train Run",
    "type": "road",
@@ -580,21 +619,6 @@
    "url": "https://singletreeevents.com/event/the-wonder-woman-run-colombo-2027/",
    "src": "SingleTree Events",
    "time": "6:00 AM"
-  },
-  {
-   "id": "colombo-night-run-2027",
-   "name": "Colombo Night Run 2027",
-   "type": "road",
-   "start": "2027-03-13",
-   "city": "Colombo (venue to be announced)",
-   "time": "Evening (start time to be announced)",
-   "dist": "10K · 5K · 2K",
-   "org": "SingleTree Events",
-   "about": "A night-time running festival through Colombo, billed as the first of its kind in Sri Lanka. Run 2K, 5K or 10K, followed by after-run celebrations through the night. Every finisher gets a T-shirt and an exclusive finisher's medal, and prizes go to 40 winners, men and women, in each category. Organised by SingleTree Events; not the same as the free weekly Colombo Night Run community group.",
-   "url": "https://singletreeevents.com/",
-   "src": "SingleTree Events (Facebook)",
-   "reg": "Opening soon",
-   "end": "2027-03-14"
   },
   {
    "id": "festival",
