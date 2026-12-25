@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:59:43+05:30",
+ "updated": "2026-12-25T06:51:10+05:30",
  "events": [
   {
    "id": "galle-rfsl",
@@ -679,6 +679,18 @@
    "org": "Listed by LSR Colombo Marathon",
    "about": "Listed on LSR Colombo Marathon. Added automatically; check the event page for distances, start time and registration.",
    "url": "https://colombomarathon.com/news-details.php?id=42",
+   "src": "LSR Colombo Marathon"
+  },
+  {
+   "id": "340-million-runners-in-china-take-part-in-online-marathon-ev",
+   "name": "340 Million Runners in China Take Part in ‘Online Marathon’ Events in the last 4 years Today, (",
+   "type": "road",
+   "start": "2027-11-09",
+   "city": "28",
+   "dist": "See event page",
+   "org": "Listed by LSR Colombo Marathon",
+   "about": "Listed on LSR Colombo Marathon. Added automatically; check the event page for distances, start time and registration.",
+   "url": "https://colombomarathon.com/news-details.php?id=12",
    "src": "LSR Colombo Marathon"
   },
   {
